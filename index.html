@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Step-by-step guide to turning a web form into a request tracker. Includes a walkthrough of AITable’s form and Kanban steps, checked on 6 December 2026, and a comparison of free options.">
+  <title>How to build a Service Request Tracker with a Kanban Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to guide</a>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">A practical guide</p>
+      <h1>How to track service requests from a web form</h1>
+      <p class="intro">Turn a web form into a shared request tracker with a status board. Start with the free option, then follow a step-by-step walkthrough in AITable if you want a dedicated tool.</p>
+      <p class="checked">Last checked: 6 Dec 2026</p>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section aria-labelledby="before-you-start">
+      <h2 id="before-you-start">Before you start</h2>
+      <p>Every form response can become a row in a table, and a status column shows what is done. That gives a small team one place to see every request. This guide covers three ways to do it, then walks through one of them in detail.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Option</th><th>Best for</th><th>Cost and limits</th></tr></thead>
+        <tbody>
+          <tr><td>Google Forms and Google Sheets</td><td>Starting for free with no new tool</td><td>Free with a Google account. Add a Status column and sort by hand. Sheets has no built-in Kanban board.</td></tr>
+          <tr><td>Airtable form view</td><td>Teams already using Airtable</td><td>Form views are part of Airtable’s product. <a href="https://support.airtable.com/docs/building-and-sharing-forms-in-airtable">Airtable’s form guide</a>. Check current plan limits on Airtable’s pricing page.</td></tr>
+          <tr><td>AITable (walkthrough below)</td><td>A form, datasheet and Kanban board in one place</td><td>Check current pricing on aitable.ai before you start; sources we found disagree.</td></tr>
+        </tbody>
+      </table></div>
+      <p>The steps below follow AITable. The same idea works with the other two options.</p>
+      <p>For the AITable walkthrough you need a free AITable account and permission to create a datasheet and form. For any option, make a short list of the details you need, such as a name, email address, and request.</p>
+    </section>
+    <section class="outcome" aria-labelledby="outcome-title">
+      <h2 id="outcome-title">What you will have when you finish</h2>
+      <ul>
+        <li>A datasheet that holds every request in one place.</li>
+        <li>A form that sends new requests straight into that datasheet.</li>
+        <li>A status board that shows which requests are undone, in progress or done.</li>
+      </ul>
+    </section>
+    <nav class="contents" aria-label="Guide contents">
+      <h2>In this guide</h2>
+      <ol>
+        <li><a href="#create">Create your base</a></li>
+        <li><a href="#form">Build a form from the view</a></li>
+        <li><a href="#map">Map the fields</a></li>
+        <li><a href="#share">Share the form link</a></li>
+        <li><a href="#test">Test one submission</a></li>
+        <li><a href="#status">Add a status view</a></li>
+      </ol>
+    </nav>
+    <section id="create" class="step">
+      <p class="step-number">Step 01</p><h2>Create your base</h2>
+      <p>In the sidebar, click <strong>+ Add</strong>, then select <strong>New datasheet</strong>. Name it something useful, such as “Service requests.” A new datasheet starts with three blank rows, so keep them apart from your test entry later.</p>
+      <p>Each column is a field and each row is a record. A new datasheet starts with <strong>Title</strong>, <strong>Options</strong> and <strong>Attachments</strong>. Use <strong>Title</strong> for the person’s name, then add <strong>Email</strong> and <strong>Request details</strong> with the <strong>+</strong> at the right end of the header row.</p>
+      <p class="source"><a href="https://help.aitable.ai/docs/guide/quick-start-datasheet/">AITable: creating a datasheet and fields</a></p>
+    </section>
+    <section id="form" class="step">
+      <p class="step-number">Step 02</p><h2>Build a form from the view</h2>
+      <p>In the sidebar, click <strong>+ Add</strong>, then select <strong>New form</strong>. Choose the datasheet that will store the answers, then click <strong>Create form</strong>. The form shows that datasheet’s fields. A form can also be added as a view inside the datasheet through <strong>Add view</strong>.</p>
+      <p>Your form is saved as its own item and is linked to the datasheet, so the answers go there. Give it a clear purpose so people know what to provide.</p>
+      <p class="source"><a href="https://help.aitable.ai/docs/guide/magic-form/">AITable: forms and form settings</a></p>
+    </section>
+    <section id="map" class="step">
+      <p class="step-number">Step 03</p><h2>Map the fields</h2>
+      <p>Check that each question on the form fills the right column. The name should go to <strong>Title</strong>, the email address to <strong>Email</strong>, and the request to <strong>Request details</strong>.</p>
+      <p>To remove a question from the form, open the datasheet’s grid view, click <strong>Hide fields</strong>, and switch off that field. Open the form again and the question is gone. Switch the field back on to restore it.</p>
+          </section>
+    <section id="share" class="step">
+      <p class="step-number">Step 04</p><h2>Share the form link</h2>
+      <p>In the form, click <strong>Share</strong> in the upper-right corner, then <strong>Create public link</strong>. Copy the link for the people who will submit responses.</p>
+      <p>Note: this link is public. Anyone who has it can open the form and submit an answer without an AITable login, so share it only with the people you want to hear from.</p>
+      <p>Before you send the link, decide what information the form should collect, and collect only what you need.</p>
+      <p>To work on the records with a colleague, use the <strong>Share</strong> button on the datasheet and give them only the access they need. Send respondents the form link, not the datasheet.</p>
+      <p class="source"><a href="https://help.aitable.ai/docs/guide/manual-share/">AITable: sharing a datasheet</a> · <a href="https://help.aitable.ai/docs/guide/faq-file-permission/">AITable: permissions</a> · <a href="https://aitable.ai/pricing/">AITable: current plans and limits</a></p>
+    </section>
+    <section id="test" class="step">
+      <p class="step-number">Step 05</p><h2>Test one submission</h2>
+      <p>Open the form link as a respondent would. Enter a clearly labelled test name, an email address you control, and a short request. Submit it once.</p>
+      <p>Return to the datasheet and reload the page. The new record may not appear until you reload. Check that each answer appears in the intended column and that the questions make sense. If something is out of place, correct the view or form settings and test again before sharing widely.</p>
+      <p>Keep the test identifiable so nobody mistakes it for a real request. Follow your team’s process for removing test records after the check.</p>
+    </section>
+    <section id="status" class="step">
+      <p class="step-number">Step 06</p><h2>Add a status view</h2>
+      <p>In the datasheet, click <strong>+ New view</strong> on the view tab bar and select <strong>Kanban</strong>. When prompted, create a Select field for the columns, for example <strong>Status</strong>. The default columns are <strong>undone</strong>, <strong>in progress</strong> and <strong>done</strong>, and records without a status appear under <strong>Uncategorized</strong>.</p>
+      <p>The kanban is another view of the same records. New entries may appear under Uncategorized until you give them a status. Agree on what each stage means, then update each record as work progresses.</p>
+      <p class="source"><a href="https://help.aitable.ai/docs/guide/manual-kanban-view/">AITable: kanban view setup</a> · <a href="https://help.aitable.ai/docs/guide/custom-view/">AITable: customizing views</a></p>
+    </section>
+    <section class="sample" aria-labelledby="sample-title">
+      <h2 id="sample-title">A sample setup to copy</h2>
+      <p>Use these columns for a service-request table. Add a Select field called Status with the options below.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Column</th><th>Field type</th><th>Example entry</th></tr></thead>
+        <tbody>
+          <tr><td>Title (use it for the name)</td><td>Text</td><td>Sam Lee</td></tr>
+          <tr><td>Email</td><td>Email</td><td>sam@example.com</td></tr>
+          <tr><td>Request details</td><td>Long text</td><td>Need a quote for a two-hour workshop.</td></tr>
+          <tr><td>Status</td><td>Select</td><td>undone, in progress, done</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+    <section class="checklist" aria-labelledby="checklist-title">
+      <h2 id="checklist-title">Before you share the form link</h2>
+      <ul>
+        <li>You have submitted one test entry and found it in the datasheet.</li>
+        <li>Every question on the form has the right column.</li>
+        <li>You have hidden any field you do not want the public to see.</li>
+        <li>You have asked only for information you need. Do not ask for ID numbers, bank details or other sensitive information.</li>
+        <li>You understand that anyone with the link can submit an answer. Do not use a public link for sensitive information.</li>
+      </ul>
+    </section>
+    <section class="mistakes" aria-labelledby="mistakes-title">
+      <h2 id="mistakes-title">Common mistakes</h2>
+      <ul>
+        <li><strong>Sharing the wrong link.</strong> Send the form link to respondents and review datasheet access separately.</li>
+        <li><strong>Hiding the wrong field or overlooking the order.</strong> Check the original view and the form after changes.</li>
+        <li><strong>Mistaking a filtered view for missing data.</strong> Filters control which records a view shows; they do not delete the underlying data.</li>
+        <li><strong>Assuming every collaborator can change the structure.</strong> Roles control what people can see and edit.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="wrap"><p>Steps checked on 6 December 2026 in a live AITable account. Product screens change, so if a menu label differs, check the help links in each step.</p></footer>
+</body>
+</html>
